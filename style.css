@@ -1,0 +1,42 @@
+html,
+body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #546b7b;
+}
+
+main {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: pan-y;
+  position: absolute;
+  inset: 0;
+}
+
+canvas[hidden] {
+  display: none;
+}
+
+#status {
+  position: absolute;
+  left: 12px;
+  bottom: 12px;
+  font: 12px system-ui;
+  color: white;
+  background: #263640;
+  padding: 8px;
+  border-radius: 5px;
+}
+
+#status[hidden] {
+  display: none;
+}

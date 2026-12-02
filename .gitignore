@@ -1,0 +1,18 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor & IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs & temporary files
+*.log
+*.tmp
+.vercel
+
+# Uncompressed local source artwork (served version is assets/landscape.webp)
+Ethereal Purple Flower Matrix Landscape.png
